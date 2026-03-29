@@ -1,0 +1,27 @@
+{
+  "app": {
+    "name": "RecoShop",
+    "version": "1.0.0",
+    "language": "uk",
+    "description": "Інтелектуальна система рекомендацій товарів"
+  },
+  "ui": {
+    "primaryColor": "#1a237e",
+    "accentColor": "#3949ab",
+    "errorColor": "#c62828",
+    "successColor": "#2e7d32",
+    "warningColor": "#e65100",
+    "itemsPerPage": 50
+  },
+  "api": {
+    "baseUrl": "/api",
+    "timeout": 10000
+  },
+  "validation": {
+    "minNameLength": 2,
+    "maxNameLength": 100,
+    "maxEmailLength": 100,
+    "maxProductNameLength": 200,
+    "maxPriceValue": 1000000
+  }
+}

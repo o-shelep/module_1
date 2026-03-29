@@ -1,0 +1,207 @@
+[2026-03-28T19:08:58.619Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-28T19:10:39.643Z] [REQUEST] GET    /api/stats → 200 (466ms)
+[2026-03-28T19:17:01.314Z] [INFO   ] Демо-дані успішно завантажено
+[2026-03-28T19:17:01.341Z] [REQUEST] POST   /api/seed → 200 (270ms)
+[2026-03-28T19:17:01.476Z] [REQUEST] GET    /api/stats → 200 (67ms)
+[2026-03-28T19:17:04.437Z] [REQUEST] GET    /api/users → 200 (49ms)
+[2026-03-28T19:17:04.524Z] [REQUEST] GET    /api/products → 200 (10ms)
+[2026-03-28T19:17:04.647Z] [REQUEST] GET    /api/purchases → 200 (132ms)
+[2026-03-28T19:17:28.027Z] [REQUEST] GET    /api/stats → 304 (14ms)
+[2026-03-28T19:17:28.880Z] [REQUEST] GET    /api/users → 304 (1ms)
+[2026-03-28T19:17:28.883Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-28T19:19:58.204Z] [INFO   ] Рекомендації для user=2: topN=10, K=5, знайдено=5
+[2026-03-28T19:19:58.206Z] [REQUEST] GET    /api/recommendations/2?topN=10&k=5 → 200 (23ms)
+[2026-03-28T19:25:24.392Z] [INFO   ] Рекомендації для user=2: topN=10, K=10, знайдено=7
+[2026-03-28T19:25:24.393Z] [REQUEST] GET    /api/recommendations/2?topN=10&k=10 → 200 (4ms)
+[2026-03-28T19:25:27.830Z] [INFO   ] Рекомендації для user=2: topN=10, K=10, знайдено=7
+[2026-03-28T19:25:27.832Z] [REQUEST] GET    /api/recommendations/2?topN=10&k=10 → 304 (4ms)
+[2026-03-28T19:25:30.036Z] [INFO   ] Рекомендації для user=2: topN=3, K=10, знайдено=3
+[2026-03-28T19:25:30.037Z] [REQUEST] GET    /api/recommendations/2?topN=3&k=10 → 200 (3ms)
+[2026-03-28T21:09:07.292Z] [REQUEST] GET    /api/users → 304 (78ms)
+[2026-03-28T21:09:07.296Z] [REQUEST] GET    /api/products → 304 (114ms)
+[2026-03-28T21:09:07.355Z] [REQUEST] GET    /api/purchases → 200 (145ms)
+[2026-03-28T21:09:08.090Z] [REQUEST] GET    /api/purchases → 304 (21ms)
+[2026-03-28T21:09:08.097Z] [REQUEST] GET    /api/stats → 304 (29ms)
+[2026-03-28T21:09:08.098Z] [INFO   ] Точність розрахована: K=5
+[2026-03-28T21:09:08.100Z] [REQUEST] GET    /api/accuracy?k=5 → 200 (42ms)
+[2026-03-28T21:47:15.913Z] [REQUEST] GET    /api/stats → 304 (137ms)
+[2026-03-28T21:47:25.094Z] [REQUEST] GET    /api/users → 304 (17ms)
+[2026-03-28T21:47:25.097Z] [REQUEST] GET    /api/products → 304 (17ms)
+[2026-03-28T21:47:25.119Z] [REQUEST] GET    /api/purchases → 304 (40ms)
+[2026-03-28T21:52:30.275Z] [REQUEST] GET    /api/users → 304 (4ms)
+[2026-03-28T21:52:30.284Z] [REQUEST] GET    /api/purchases → 304 (12ms)
+[2026-03-28T21:52:32.041Z] [REQUEST] GET    /api/purchases → 304 (23ms)
+[2026-03-28T21:52:32.042Z] [REQUEST] GET    /api/stats → 304 (25ms)
+[2026-03-28T21:52:32.047Z] [INFO   ] Точність розрахована: K=5
+[2026-03-28T21:52:32.049Z] [REQUEST] GET    /api/accuracy?k=5 → 304 (32ms)
+[2026-03-28T21:52:41.896Z] [REQUEST] GET    /api/purchases → 304 (7ms)
+[2026-03-28T21:52:41.898Z] [REQUEST] GET    /api/stats → 304 (8ms)
+[2026-03-28T21:52:41.903Z] [INFO   ] Точність розрахована: K=3
+[2026-03-28T21:52:41.905Z] [REQUEST] GET    /api/accuracy?k=3 → 200 (15ms)
+[2026-03-28T21:52:44.896Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-28T21:52:44.896Z] [REQUEST] GET    /api/stats → 304 (5ms)
+[2026-03-28T21:52:44.897Z] [INFO   ] Точність розрахована: K=2
+[2026-03-28T21:52:44.898Z] [REQUEST] GET    /api/accuracy?k=2 → 200 (9ms)
+[2026-03-28T21:52:47.615Z] [REQUEST] GET    /api/stats → 304 (4ms)
+[2026-03-28T21:52:47.616Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-28T21:52:47.617Z] [INFO   ] Точність розрахована: K=10
+[2026-03-28T21:52:47.618Z] [REQUEST] GET    /api/accuracy?k=10 → 200 (9ms)
+[2026-03-28T21:53:20.006Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-28T21:53:20.010Z] [REQUEST] GET    /api/purchases → 304 (6ms)
+[2026-03-28T21:53:21.393Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-28T21:53:21.400Z] [REQUEST] GET    /api/products → 304 (3ms)
+[2026-03-28T21:53:21.402Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-28T21:53:22.376Z] [REQUEST] GET    /api/stats → 304 (4ms)
+[2026-03-28T21:53:24.654Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-28T21:53:24.660Z] [REQUEST] GET    /api/products → 304 (2ms)
+[2026-03-28T21:53:24.662Z] [REQUEST] GET    /api/purchases → 304 (4ms)
+[2026-03-28T21:53:25.936Z] [REQUEST] GET    /api/users → 304 (1ms)
+[2026-03-28T21:53:25.941Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-28T21:53:27.311Z] [REQUEST] GET    /api/stats → 304 (4ms)
+[2026-03-28T21:53:27.315Z] [INFO   ] Точність розрахована: K=5
+[2026-03-28T21:53:27.313Z] [REQUEST] GET    /api/purchases → 304 (2ms)
+[2026-03-28T21:53:27.315Z] [REQUEST] GET    /api/accuracy?k=5 → 304 (10ms)
+[2026-03-28T21:53:33.681Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-28T21:53:33.683Z] [REQUEST] GET    /api/purchases → 304 (3ms)
+[2026-03-28T21:53:34.254Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-28T21:53:34.259Z] [REQUEST] GET    /api/products → 304 (3ms)
+[2026-03-28T21:53:34.261Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-28T21:53:35.126Z] [REQUEST] GET    /api/stats → 304 (4ms)
+[2026-03-28T21:53:36.138Z] [REQUEST] GET    /api/users → 304 (1ms)
+[2026-03-28T21:53:36.141Z] [REQUEST] GET    /api/purchases → 304 (2ms)
+[2026-03-28T21:53:36.599Z] [REQUEST] GET    /api/stats → 304 (6ms)
+[2026-03-28T21:53:36.602Z] [REQUEST] GET    /api/purchases → 304 (4ms)
+[2026-03-28T21:53:36.603Z] [REQUEST] GET    /api/accuracy?k=5 → 304 (12ms)
+[2026-03-28T21:53:36.603Z] [INFO   ] Точність розрахована: K=5
+[2026-03-28T21:54:06.218Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-28T21:54:06.218Z] [REQUEST] GET    /api/stats → 304 (6ms)
+[2026-03-28T21:54:06.219Z] [INFO   ] Точність розрахована: K=7
+[2026-03-28T21:54:06.219Z] [REQUEST] GET    /api/accuracy?k=7 → 200 (7ms)
+[2026-03-28T21:54:08.280Z] [REQUEST] GET    /api/purchases → 304 (7ms)
+[2026-03-28T21:54:08.284Z] [REQUEST] GET    /api/stats → 304 (8ms)
+[2026-03-28T21:54:08.292Z] [INFO   ] Точність розрахована: K=10
+[2026-03-28T21:54:08.293Z] [REQUEST] GET    /api/accuracy?k=10 → 304 (21ms)
+[2026-03-29T08:28:08.686Z] [REQUEST] GET    /api/purchases → 304 (207ms)
+[2026-03-29T08:28:08.690Z] [REQUEST] GET    /api/stats → 304 (205ms)
+[2026-03-29T08:28:08.690Z] [INFO   ] Точність розрахована: K=5
+[2026-03-29T08:28:08.691Z] [REQUEST] GET    /api/accuracy?k=5 → 304 (289ms)
+[2026-03-29T08:28:11.517Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-29T08:28:11.528Z] [REQUEST] GET    /api/purchases → 304 (8ms)
+[2026-03-29T08:28:14.436Z] [REQUEST] GET    /api/users → 304 (3ms)
+[2026-03-29T08:28:14.438Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-29T08:28:14.440Z] [REQUEST] GET    /api/products → 304 (2ms)
+[2026-03-29T08:28:22.566Z] [REQUEST] GET    /api/stats → 304 (4ms)
+[2026-03-29T08:30:43.766Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-29T08:30:43.769Z] [REQUEST] GET    /api/products → 304 (2ms)
+[2026-03-29T08:30:43.771Z] [REQUEST] GET    /api/purchases → 304 (3ms)
+[2026-03-29T08:30:46.981Z] [REQUEST] GET    /api/users → 304 (1ms)
+[2026-03-29T08:30:46.983Z] [REQUEST] GET    /api/purchases → 304 (3ms)
+[2026-03-29T08:35:06.825Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:35:09.667Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:35:14.572Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:35:22.149Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:35:29.478Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:35:35.489Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:35:47.377Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:35:59.998Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:36:03.609Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:36:04.395Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:36:05.143Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:36:06.367Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:36:07.168Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:36:07.814Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:36:08.552Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:36:23.873Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T08:38:59.721Z] [REQUEST] GET    /api/users → 304 (341ms)
+[2026-03-29T08:38:59.725Z] [REQUEST] GET    /api/purchases → 304 (320ms)
+[2026-03-29T09:04:21.569Z] [REQUEST] GET    /api/purchases → 304 (60ms)
+[2026-03-29T09:04:21.561Z] [REQUEST] GET    /api/users → 304 (92ms)
+[2026-03-29T09:04:21.574Z] [REQUEST] GET    /api/products → 304 (60ms)
+[2026-03-29T09:04:24.031Z] [REQUEST] GET    /api/stats → 304 (25ms)
+[2026-03-29T09:07:15.046Z] [REQUEST] GET    /api/stats → 304 (183ms)
+[2026-03-29T09:07:30.897Z] [REQUEST] GET    /api/stats → 304 (8ms)
+[2026-03-29T09:07:37.593Z] [REQUEST] GET    /api/users → 304 (37ms)
+[2026-03-29T09:07:37.597Z] [REQUEST] GET    /api/products → 304 (49ms)
+[2026-03-29T09:07:37.635Z] [REQUEST] GET    /api/purchases → 304 (74ms)
+[2026-03-29T09:09:07.815Z] [REQUEST] GET    /api/stats → 304 (12ms)
+[2026-03-29T09:11:01.325Z] [REQUEST] GET    /api/users → 304 (110ms)
+[2026-03-29T09:11:01.332Z] [REQUEST] GET    /api/products → 304 (90ms)
+[2026-03-29T09:11:01.380Z] [REQUEST] GET    /api/purchases → 304 (138ms)
+[2026-03-29T09:11:03.789Z] [REQUEST] GET    /api/users → 304 (4ms)
+[2026-03-29T09:11:03.797Z] [REQUEST] GET    /api/purchases → 304 (12ms)
+[2026-03-29T09:13:07.606Z] [REQUEST] GET    /api/users → 304 (3ms)
+[2026-03-29T09:13:07.612Z] [REQUEST] GET    /api/purchases → 304 (9ms)
+[2026-03-29T09:16:03.745Z] [REQUEST] GET    /api/users → 304 (7ms)
+[2026-03-29T09:16:03.750Z] [REQUEST] GET    /api/purchases → 304 (8ms)
+[2026-03-29T09:16:06.289Z] [REQUEST] GET    /api/users → 304 (18ms)
+[2026-03-29T09:16:06.292Z] [REQUEST] GET    /api/products → 304 (19ms)
+[2026-03-29T09:16:06.295Z] [REQUEST] GET    /api/purchases → 304 (21ms)
+[2026-03-29T09:16:18.166Z] [REQUEST] GET    /api/stats → 304 (40ms)
+[2026-03-29T09:19:11.679Z] [REQUEST] GET    /api/users → 304 (3ms)
+[2026-03-29T09:19:11.681Z] [REQUEST] GET    /api/products → 304 (4ms)
+[2026-03-29T09:19:11.684Z] [REQUEST] GET    /api/purchases → 304 (6ms)
+[2026-03-29T09:19:13.333Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-29T09:19:13.336Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-29T09:19:17.039Z] [REQUEST] GET    /api/purchases → 304 (24ms)
+[2026-03-29T09:19:17.040Z] [REQUEST] GET    /api/stats → 304 (25ms)
+[2026-03-29T09:19:17.045Z] [INFO   ] Точність розрахована: K=5
+[2026-03-29T09:19:17.046Z] [REQUEST] GET    /api/accuracy?k=5 → 304 (33ms)
+[2026-03-29T09:19:27.904Z] [REQUEST] GET    /api/stats → 304 (4ms)
+[2026-03-29T09:19:29.871Z] [REQUEST] GET    /api/stats → 304 (7ms)
+[2026-03-29T09:19:29.875Z] [REQUEST] GET    /api/purchases → 304 (3ms)
+[2026-03-29T09:19:29.876Z] [INFO   ] Точність розрахована: K=5
+[2026-03-29T09:19:29.876Z] [REQUEST] GET    /api/accuracy?k=5 → 304 (12ms)
+[2026-03-29T09:22:14.281Z] [REQUEST] GET    /api/purchases → 304 (18ms)
+[2026-03-29T09:22:14.283Z] [REQUEST] GET    /api/users → 304 (97ms)
+[2026-03-29T09:22:15.436Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-29T09:22:15.443Z] [REQUEST] GET    /api/products → 304 (3ms)
+[2026-03-29T09:22:15.445Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-29T09:22:16.055Z] [REQUEST] GET    /api/stats → 304 (7ms)
+[2026-03-29T09:23:02.099Z] [REQUEST] GET    /api/users → 304 (3ms)
+[2026-03-29T09:23:02.100Z] [REQUEST] GET    /api/products → 304 (3ms)
+[2026-03-29T09:23:02.103Z] [REQUEST] GET    /api/purchases → 304 (6ms)
+[2026-03-29T09:23:02.724Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-29T09:23:02.727Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-29T09:23:05.531Z] [REQUEST] GET    /api/stats → 304 (5ms)
+[2026-03-29T09:23:08.892Z] [REQUEST] GET    /api/stats → 304 (5ms)
+[2026-03-29T09:23:22.423Z] [REQUEST] GET    /api/users → 304 (3ms)
+[2026-03-29T09:23:22.429Z] [REQUEST] GET    /api/products → 304 (8ms)
+[2026-03-29T09:23:22.431Z] [REQUEST] GET    /api/purchases → 304 (8ms)
+[2026-03-29T09:24:13.427Z] [REQUEST] GET    /api/products → 304 (2ms)
+[2026-03-29T09:24:13.430Z] [REQUEST] GET    /api/users → 304 (5ms)
+[2026-03-29T09:24:13.432Z] [REQUEST] GET    /api/purchases → 304 (6ms)
+[2026-03-29T09:24:34.293Z] [REQUEST] GET    /api/stats → 304 (3ms)
+[2026-03-29T09:24:35.855Z] [REQUEST] GET    /api/users → 304 (2ms)
+[2026-03-29T09:24:35.859Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-29T09:24:37.631Z] [REQUEST] GET    /api/stats → 304 (16ms)
+[2026-03-29T09:24:37.634Z] [REQUEST] GET    /api/purchases → 304 (2ms)
+[2026-03-29T09:24:37.635Z] [INFO   ] Точність розрахована: K=5
+[2026-03-29T09:24:37.636Z] [REQUEST] GET    /api/accuracy?k=5 → 304 (21ms)
+[2026-03-29T09:24:43.608Z] [INFO   ] Дані експортовано у CSV: export_1774776283585.csv
+[2026-03-29T09:24:43.621Z] [REQUEST] GET    /api/export?format=csv → 200 (66ms)
+[2026-03-29T09:25:07.387Z] [REQUEST] GET    /api/users → 304 (1ms)
+[2026-03-29T09:25:07.393Z] [REQUEST] GET    /api/purchases → 304 (4ms)
+[2026-03-29T09:25:07.927Z] [REQUEST] GET    /api/users → 304 (3ms)
+[2026-03-29T09:25:07.928Z] [REQUEST] GET    /api/products → 304 (3ms)
+[2026-03-29T09:25:07.930Z] [REQUEST] GET    /api/purchases → 304 (4ms)
+[2026-03-29T09:26:57.251Z] [REQUEST] GET    /api/purchases → 304 (53ms)
+[2026-03-29T09:26:57.338Z] [REQUEST] GET    /api/stats → 304 (140ms)
+[2026-03-29T09:26:57.339Z] [INFO   ] Точність розрахована: K=5
+[2026-03-29T09:26:57.339Z] [REQUEST] GET    /api/accuracy?k=5 → 304 (147ms)
+[2026-03-29T10:24:58.504Z] [INFO   ] Інтелектуальна система рекомендацій товарів v1.0.0 запущено на порту 5000
+[2026-03-29T10:49:23.638Z] [REQUEST] GET    /api/purchases → 304 (559ms)
+[2026-03-29T10:49:23.640Z] [REQUEST] GET    /api/stats → 304 (557ms)
+[2026-03-29T10:49:23.642Z] [REQUEST] GET    /api/accuracy?k=7 → 304 (616ms)
+[2026-03-29T10:49:23.640Z] [INFO   ] Точність розрахована: K=7
+[2026-03-29T10:49:24.856Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-29T10:49:24.857Z] [REQUEST] GET    /api/stats → 304 (6ms)
+[2026-03-29T10:49:24.858Z] [REQUEST] GET    /api/accuracy?k=10 → 304 (6ms)
+[2026-03-29T10:49:24.858Z] [INFO   ] Точність розрахована: K=10
+[2026-03-29T10:49:33.380Z] [REQUEST] GET    /api/purchases → 304 (5ms)
+[2026-03-29T10:49:33.381Z] [REQUEST] GET    /api/stats → 304 (6ms)
+[2026-03-29T10:49:33.382Z] [INFO   ] Точність розрахована: K=2
+[2026-03-29T10:49:33.383Z] [REQUEST] GET    /api/accuracy?k=2 → 304 (9ms)
+[2026-03-29T10:53:49.573Z] [REQUEST] GET    /api/users → 304 (3ms)
+[2026-03-29T10:53:49.575Z] [REQUEST] GET    /api/products → 304 (4ms)
+[2026-03-29T10:53:49.577Z] [REQUEST] GET    /api/purchases → 304 (6ms)
+[2026-03-29T10:53:51.340Z] [REQUEST] GET    /api/stats → 304 (4ms)
