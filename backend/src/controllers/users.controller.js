@@ -24,6 +24,8 @@ const create = async (req, res) => {
     logger.info(`Додано користувача: ${name.trim()} (id=${result.insertId})`);
     res.status(201).json({ id: result.insertId, name: name.trim(), email });
   } catch (err) {
+    if (err.code === 'ER_DUP_ENTRY')
+      return res.status(409).json({ error: 'Користувач із таким email вже існує.' });
     logger.error(`POST /api/users: ${err.message}`);
     res.status(500).json({ error: 'Не вдалося створити користувача.' });
   }
